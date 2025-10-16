@@ -1,0 +1,27 @@
+[
+  {
+    "ProductoID": 101,
+    "NombreProducto": "Laptop HP Pavilion 15",
+    "Categoria": "Computadoras"
+  },
+  {
+    "ProductoID": 102,
+    "NombreProducto": "Mouse Inalámbrico Logitech M510",
+    "Categoria": "Accesorios"
+  },
+  {
+    "ProductoID": 103,
+    "NombreProducto": "Teclado Mecánico Redragon K552",
+    "Categoria": "Accesorios"
+  },
+  {
+    "ProductoID": 104,
+    "NombreProducto": "Monitor Samsung 24 pulgadas",
+    "Categoria": "Monitores"
+  },
+  {
+    "ProductoID": 105,
+    "NombreProducto": "Auriculares Sony WH-1000XM4",
+    "Categoria": "Audio"
+  }
+]
